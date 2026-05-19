@@ -1,0 +1,885 @@
+{
+  "business": {
+    "url": "https://www.google.com/maps/search/?api=1&query=Art%20Floral%20Aribau&query_place_id=ChIJF-C3zp-ipBIRcj19MoDlFvo",
+    "city": "Barcelona",
+    "phone": "+34 601 07 39 04",
+    "state": "Barcelona",
+    "title": "Art Floral Aribau",
+    "address": "Carrer d'Aribau, 312, Sarrià-Sant Gervasi, 08006 Barcelona, España",
+    "placeId": "ChIJF-C3zp-ipBIRcj19MoDlFvo",
+    "website": "https://artfloral.es/",
+    "location": {
+      "lat": 41.3992213,
+      "lng": 2.1458872
+    },
+    "plusCode": "94XW+M9 Barcelona, España",
+    "subTitle": null,
+    "categories": [
+      "Floristería",
+      "Proveedor de plantas artificiales",
+      "Proveedor de equipos para tiendas"
+    ],
+    "postalCode": "08006",
+    "totalScore": 4.8,
+    "countryCode": "ES",
+    "description": null,
+    "imagesCount": 56,
+    "reviewsTags": [
+      {
+        "count": 3,
+        "title": "regalar"
+      },
+      {
+        "count": 2,
+        "title": "precio"
+      }
+    ],
+    "categoryName": "Floristería",
+    "neighborhood": "Sarrià-Sant Gervasi",
+    "openingHours": [
+      {
+        "day": "martes",
+        "hours": "9 AM to 9 PM"
+      },
+      {
+        "day": "miércoles",
+        "hours": "9 AM to 9 PM"
+      },
+      {
+        "day": "jueves",
+        "hours": "7 AM to 9 PM"
+      },
+      {
+        "day": "viernes",
+        "hours": "9 AM to 9 PM"
+      },
+      {
+        "day": "sábado",
+        "hours": "10 AM to 3 PM"
+      },
+      {
+        "day": "domingo",
+        "hours": "10 AM to 3 PM"
+      },
+      {
+        "day": "lunes",
+        "hours": "9 AM to 9 PM"
+      }
+    ],
+    "reviewsCount": 44,
+    "additionalInfo": {
+      "Pagos": [
+        {
+          "Pagos móviles mediante NFC": true
+        },
+        {
+          "Tarjetas de crédito": true
+        },
+        {
+          "Tarjetas de débito": true
+        },
+        {
+          "Tarjetas de crédito": true
+        }
+      ],
+      "Accesibilidad": [
+        {
+          "Entrada accesible para personas en silla de ruedas": true
+        },
+        {
+          "Estacionamiento accesible para personas en silla de ruedas": false
+        }
+      ],
+      "Planificación": [
+        {
+          "Visita rápida": true
+        }
+      ],
+      "Opciones de servicio": [
+        {
+          "Entrega a domicilio": true
+        },
+        {
+          "Retiro en tienda": true
+        },
+        {
+          "Compras en tienda": true
+        }
+      ]
+    },
+    "phoneUnformatted": "+34601073904",
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "reviewsDistribution": {
+      "oneStar": 2,
+      "twoStar": 0,
+      "fiveStar": 40,
+      "fourStar": 2,
+      "threeStar": 0
+    }
+  },
+  "reviews": [
+    {
+      "name": "Sofia Guardincerri",
+      "text": "Una atención de 10 por parte de Alexandra. Me preparó un ramo de flores increíble y súper rápido. 100% recomendado el lugar",
+      "stars": 5,
+      "publishAt": "Hace 2 semanas",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2026-05-01T10:08:20.866Z",
+      "responseFromOwnerDate": "2026-05-01T17:10:31.000Z",
+      "responseFromOwnerText": "Muchas gracias Sofía por tu valoración. \nComo bien dices el equipo de ART FLORAL, está compuesto por grandes maestros floristas.\nDonde el buen trato y el buen hacer, priman por encima de todo.",
+      "reviewerNumberOfReviews": 16
+    },
+    {
+      "name": "Anastasia Vert",
+      "text": "Me encanta esta floristería! Las chicas son muy atentas y agradables, y hacen ramos muy bonitos. La recomiendo mucho! ✨",
+      "stars": 5,
+      "publishAt": "Hace un mes",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2026-04-05T21:43:52.718Z",
+      "responseFromOwnerDate": "2026-04-06T08:24:36.000Z",
+      "responseFromOwnerText": "Muchas gracias Anastasia por tu valoración.\nNos encanta y nos motiva para ir mejorando dia a día y año tras año.\n",
+      "reviewerNumberOfReviews": 26
+    },
+    {
+      "name": "Jimena berroteran",
+      "text": "Me sorprendió muchísimo la calidad del arte floral, cada arreglo está hecho con muchísimo detalle y buen gusto. Se nota la pasión que le ponen a su trabajo y lo cuidadas que están las flores. Todo quedó incluso mejor de lo que esperaba. Sin duda volvería a elegirlos y los recomiendo a cualquiera que quiera algo bonito y especial",
+      "stars": 5,
+      "publishAt": "Hace 2 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2026-03-19T10:32:52.000Z",
+      "responseFromOwnerDate": "2026-03-19T14:15:36.000Z",
+      "responseFromOwnerText": "Muchas gracias Jimena por tus palabras.\nComentarios como el tuyo, nos motivan ha seguir por el camino de la excelencia.\nEs un placer para nosotros, poder contar con clientes como tú, que tengan la suficiente sensibilidad para poder valorar nuestro trabajo.\nMuchas gracias de nuevo Jimena.",
+      "reviewerNumberOfReviews": 9
+    },
+    {
+      "name": "Pablo Campos Fernandez",
+      "text": "Ramos personalizados.",
+      "stars": 5,
+      "publishAt": "Hace 2 meses",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2026-02-26T11:00:43.780Z",
+      "responseFromOwnerDate": "2026-02-26T13:26:02.000Z",
+      "responseFromOwnerText": "Muchas gracias Pablo por tu valoración.\nNos motiva para seguir haciendo composiciones mágicas.",
+      "reviewerNumberOfReviews": 72
+    },
+    {
+      "name": "Susanna Prades",
+      "text": "Hem anat a comprar un ram i ens ha encantat la oferta de flors i sobretot l'amabilitat i el bon gust de la dependenta, molt professional i detallista.  Segur que tornem!",
+      "stars": 5,
+      "publishAt": "Hace 3 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2026-02-04T20:04:08.536Z",
+      "responseFromOwnerDate": "2026-02-04T22:56:32.000Z",
+      "responseFromOwnerText": "Moltes gràcies Susana per el seu comentari. Ens ajuda a seguir amb la linea d'exelencia que portem com insígnia desde ja fa uns anys.\nSeguim el vostre servei!!",
+      "reviewerNumberOfReviews": 7
+    },
+    {
+      "name": "victoria p",
+      "text": "Art Floral Aribau creó un ramo precioso para el nacimiento de mi nieta. Un ramo delicado, fresco, entrega puntual y atención cercana, totalmente recomendable siempre excelente.",
+      "stars": 5,
+      "publishAt": "Hace 4 meses",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-12-21T17:34:12.802Z",
+      "responseFromOwnerDate": "2025-12-21T21:56:06.000Z",
+      "responseFromOwnerText": " Gracias Victoria por depositar tu confianza en nosotros para una ocasión tan especial.\nMuchas felicidades!!\n",
+      "reviewerNumberOfReviews": 22
+    },
+    {
+      "name": "S Y",
+      "text": "Per un aniversari molt especial vam encarregar un ram a Art Floral Barcelona per primera vegada, i en vam quedar encantadíssimes! A part de rebre un tracte fantàstic i proper en tot moment, el ram que es va entregar va sobrepassar les nostres expectatives; ben gran, preciós, flors maquíssimes i fresquíssimes, professionalitat i cura en el detall de la seva composició... ho tenia tot! Sense lloc a dubtes, recomanadíssim i repetirem de ben segur! 💐",
+      "stars": 5,
+      "publishAt": "Hace 5 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2025-12-18T10:18:05.109Z",
+      "responseFromOwnerDate": "2025-12-18T15:50:27.000Z",
+      "responseFromOwnerText": "Es un plaer per nosaltres rebre unes paraules com les que he ho escrit.\nEns motiva per fer-ho cada dia millor.\nMoltes gràcies!!",
+      "reviewerNumberOfReviews": 4
+    },
+    {
+      "name": "francisco g",
+      "text": "Encargué un ramo para un regalo en Art Floral Aribau y quedó espectacular. Supieron captar exactamente el estilo que buscaba y lo prepararon con gran cuidado. La atención fue amable y rápida. Un detalle precioso gracias a su excelente trabajo.",
+      "stars": 5,
+      "publishAt": "Hace 6 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2025-11-16T20:09:51.578Z",
+      "responseFromOwnerDate": "2025-11-17T07:53:36.000Z",
+      "responseFromOwnerText": "Trabajamos con emociones. Y ahí no podemos fallar.\nMuchas gracias Francisco por tu comentario. Nos ayuda aun más a mejorar cada día.",
+      "reviewerNumberOfReviews": 7
+    },
+    {
+      "name": "Adriá Chavarria",
+      "text": "Hemos realizado un envío i Alexandra has sido muy paciente i amable. Gracias por tu tiempo!!!",
+      "stars": 5,
+      "publishAt": "Hace 6 meses",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-10-31T14:07:14.490Z",
+      "responseFromOwnerDate": "2025-10-31T16:11:46.000Z",
+      "responseFromOwnerText": "Muchas gracias por tu confianza Adriá. Nos alegra saber que Alexandra te atendió con paciencia y amabilidad. En nuestro equipo valoramos cada experiencia positiva. ¡Esperamos volver a ayudarte pronto!",
+      "reviewerNumberOfReviews": 10
+    },
+    {
+      "name": "Dani HG",
+      "text": "Excelente floristería. En Art Floral Aribau siempre encuentro arreglos frescos, elegantes y de gran calidad. El trato es amable, profesional y personalizado. Totalmente recomendable para cualquier ocasión especial.",
+      "stars": 5,
+      "publishAt": "Hace 7 meses",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-10-12T15:20:07.313Z",
+      "responseFromOwnerDate": "2025-10-13T07:24:21.000Z",
+      "responseFromOwnerText": "Muchas gracias Dani por tu comentario. \nEn Art Floral somos muy rigurosos que las flores que salgan de nuestras tiendas, sean lo más frescas posible.\nEsto se refleja en mayor tiempo para disfrutarlas en casa.",
+      "reviewerNumberOfReviews": 77
+    },
+    {
+      "name": "Maria del mar Musté",
+      "text": "No han sido honestos ni sinceros con sus intenciones. Hay acciones que por ética profesional deberían respetarse. Me gustaría saber qué hubiesen hecho si les hacen lo mismo a ellos. Competencia desleal",
+      "stars": 1,
+      "publishAt": "Hace 8 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2025-08-31T22:34:04.804Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 6
+    },
+    {
+      "name": "Camila Rivas",
+      "text": "Atención increíble🫶🏻🫶🏻🫶🏻",
+      "stars": 5,
+      "publishAt": "Hace 9 meses",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2025-08-03T08:33:20.384Z",
+      "responseFromOwnerDate": "2025-08-04T08:38:21.000Z",
+      "responseFromOwnerText": "Muchas gracias Camila. Es un placer para nosotros poder atenderte.",
+      "reviewerNumberOfReviews": 10
+    },
+    {
+      "name": "Ally Fekaiki",
+      "text": "Anna is a great florist, and lovely person. Highly recommend.",
+      "stars": 5,
+      "publishAt": "Hace 11 meses",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-06-16T04:09:04.895Z",
+      "responseFromOwnerDate": "2025-06-16T07:37:51.000Z",
+      "responseFromOwnerText": "Thanks, Ally🌹",
+      "reviewerNumberOfReviews": 106
+    },
+    {
+      "name": "Yasmin Diaz",
+      "text": "Mi novio me regaló este ramo de Art Floral y está precioso, 😍💐 me encanta muchísimo, 🥰 no paro de verlo porque esta increíble 🥺\nGracias por crear algo tan hermoso con las flores 🩷✨",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-02-14T21:05:43.392Z",
+      "responseFromOwnerDate": "2025-02-16T12:47:55.000Z",
+      "responseFromOwnerText": "Desde Art FLORAL nos hace muy feliz tu comentario.\nMuchas gracias Yasmin.",
+      "reviewerNumberOfReviews": 11
+    },
+    {
+      "name": "Owen Tabora",
+      "text": "Excelente servicio muy recomendable🥺🤍muy atentas, responsables y sobre todo linda atención.",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2025-02-14T18:01:42.081Z",
+      "responseFromOwnerDate": "2025-02-16T12:49:18.000Z",
+      "responseFromOwnerText": "Muchas gracias Owen por tu comentario.",
+      "reviewerNumberOfReviews": 3
+    },
+    {
+      "name": "Jordi Guaus",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2025-01-17T10:43:48.731Z",
+      "responseFromOwnerDate": "2026-02-04T22:57:31.000Z",
+      "responseFromOwnerText": "Gràcies Jordi per la teva valoració ",
+      "reviewerNumberOfReviews": 42
+    },
+    {
+      "name": "Isabel Saavedra",
+      "text": "Una bella floristería, llena de encanto y calidad, tanto en plantas como en flores, y el trato con los clientes es excepcional,",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2024-12-11T11:12:52.260Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 6
+    },
+    {
+      "name": "Nicola Garoli",
+      "text": "Trato eccellente y buen gusto !! Un placer comprar ahi",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2024-12-10T17:20:17.197Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 13
+    },
+    {
+      "name": "Judith Rojas Villanueva",
+      "text": "Me gusta mucho la variedad de ramos y flores",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2024-11-05T09:43:09.027Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 405
+    },
+    {
+      "name": "Oleksandr LO",
+      "text": "Always nice bouquets and good service.",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2024-08-28T15:49:45.738Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 2
+    },
+    {
+      "name": "Johanna Nuñez",
+      "text": "Sin duda la mejor! El trato la manera en cómo realiza un ramo es el amor q pone y siempre mira q queden perfectas y a nuestro gusto! Gracias guapa le encataron los claveles a mi madre",
+      "stars": 5,
+      "publishAt": "Hace un año",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2024-05-25T05:58:54.376Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 40
+    },
+    {
+      "name": "Iura Korobov",
+      "text": "Florist are really good",
+      "stars": 5,
+      "publishAt": "Hace 2 años",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2024-03-08T09:18:01.411Z",
+      "responseFromOwnerDate": "2024-03-11T18:02:35.000Z",
+      "responseFromOwnerText": "Muchas gracias por tu confianza",
+      "reviewerNumberOfReviews": 9
+    },
+    {
+      "name": "Maria Verdugo",
+      "text": "Que simpática fue la que me preparo el ramo!!! Precioso y genial de precio!!",
+      "stars": 5,
+      "publishAt": "Hace 2 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2023-12-01T13:16:40.336Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 123
+    },
+    {
+      "name": "Kate Kuzyakina",
+      "text": "Большой выбор цветов, очень свежие, красивые! Алла помогла мне организовать сюрприз моей подруге, очень довольна качеством работы и первоклассным отношением к клиенту) отвечали очень быстро, сориентировали по всем вопросам. Спасибо!\n\nServicio excelente, las flores son siempre súper frescas y hacen ramos de flores perfectos para cualquiera ocasión. Te atienden super rápido y amablemente. Volveré seguro! 🌸",
+      "stars": 5,
+      "publishAt": "Hace 2 años",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2023-10-17T12:48:23.607Z",
+      "responseFromOwnerDate": "2023-10-18T15:18:57.000Z",
+      "responseFromOwnerText": "Muchas gracias Kate por tu confianza",
+      "reviewerNumberOfReviews": 7
+    },
+    {
+      "name": "ALFONS GUINDULAIN",
+      "text": null,
+      "stars": 4,
+      "publishAt": "Hace 3 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2023-05-08T10:28:11.846Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 15
+    },
+    {
+      "name": "Анна Царёва",
+      "text": "Hermosas flores, gran elección y buen servicio😊",
+      "stars": 5,
+      "publishAt": "Hace 3 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2023-04-13T15:35:48.720Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 14
+    },
+    {
+      "name": "Alex del Nogal",
+      "text": "Muy profesionales y lo preparan todo con mucho detalle",
+      "stars": 5,
+      "publishAt": "Hace 3 años",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2023-01-23T10:00:51.013Z",
+      "responseFromOwnerDate": "2023-01-23T16:59:02.000Z",
+      "responseFromOwnerText": "Comentarios como el tuyo nos motivan para seguir el camino de la excelencia en nuestro trabajo. Muchas gracias Alex",
+      "reviewerNumberOfReviews": 5
+    },
+    {
+      "name": "Valerii Tatarin",
+      "text": "Great selection of flowers and absolutely stunning working hours- they work even on Sundays and holidays (but till 14)!! А так же говорят на русском:)",
+      "stars": 5,
+      "publishAt": "Hace 3 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2022-11-13T13:01:56.374Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 23
+    },
+    {
+      "name": "Denisse Vera",
+      "text": "Es muy linda ♥️😍 tienen unas plantas preciosas 🌷🌻💐",
+      "stars": 5,
+      "publishAt": "Hace 3 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2022-10-18T09:14:55.124Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 221
+    },
+    {
+      "name": "Alena Kozachek",
+      "text": "Muy buena atención y diseño de ramos diferentes y con flores muy frescas. Siempre que tengo un evento acudo a esta floristería, nunca falla!! Muchas gracias",
+      "stars": 5,
+      "publishAt": "Fecha de edición: Hace 3 años",
+      "likesCount": 3,
+      "isLocalGuide": true,
+      "publishedAtDate": "2022-07-27T09:34:57.079Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 46
+    },
+    {
+      "name": "Kat C.",
+      "text": "No sólo la tienda es una bombonera de lo bonita que es, la dueña es encantadora.\nLos precios super bien y plantas y flores preciosas. Así dan ganas de volver!",
+      "stars": 5,
+      "publishAt": "Hace 4 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2022-04-08T11:30:32.643Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 104
+    },
+    {
+      "name": "marta quintano",
+      "text": "Tienda de plantas, con bastante surtido. Le puedes pedir la presentación que deseas para tu planta y ella te lo hace sin problema. Muy amable y atenta a todos los detalles.\nYo en esta ocasión compré una kentia para regalar a mi ginecólogo y ha quedado encantado!!!!!\nMuchas gracias!!!!",
+      "stars": 5,
+      "publishAt": "Hace 4 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2022-03-24T14:47:41.435Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 62
+    },
+    {
+      "name": "Albina Cheldieva",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 4 años",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2021-11-17T12:06:48.243Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 7
+    },
+    {
+      "name": "Ivan Bordacchini",
+      "text": "La mejor calidad de rosas. Son grandes y huelen como una meravilla!\nPrecio muy bueno y trato estupendo. Es un placer comprar flores y plantas en este ejercicio.",
+      "stars": 5,
+      "publishAt": "Hace 5 años",
+      "likesCount": 2,
+      "isLocalGuide": true,
+      "publishedAtDate": "2021-01-21T01:50:01.193Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 66
+    },
+    {
+      "name": "Gerard Notario",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 5 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2020-11-30T15:17:03.658Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 4
+    },
+    {
+      "name": "Joan Rosselló",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 5 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2020-11-09T16:36:26.563Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 10
+    },
+    {
+      "name": "Mario Amelotti",
+      "text": "Muy mala experiencia... No respetan unas mínimas normas de seguridad contra el Covid... Una tienda minúscula abarrotada de gente irresponsable e inconsciente de la situación en la que vivimos...he salido super estresado... espero que mi comentario les sirva para tomar conciencia...",
+      "stars": 1,
+      "publishAt": "Hace 5 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2020-11-02T12:41:02.200Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 36
+    },
+    {
+      "name": "Damian Irala",
+      "text": "Muy buena atención.",
+      "stars": 5,
+      "publishAt": "Hace 6 años",
+      "likesCount": 1,
+      "isLocalGuide": true,
+      "publishedAtDate": "2020-02-12T11:05:10.069Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 24
+    },
+    {
+      "name": "Anna Rodriguez Feliz",
+      "text": "Muy contenta con servicio para ramo de novia.",
+      "stars": 5,
+      "publishAt": "Hace 7 años",
+      "likesCount": 1,
+      "isLocalGuide": true,
+      "publishedAtDate": "2019-05-18T16:53:49.403Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 48
+    },
+    {
+      "name": "Cesc",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 7 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2019-03-23T12:29:54.872Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 17
+    },
+    {
+      "name": "Jordi A. TARRAGÓ",
+      "text": "Molt bon tracte, proper i amistós i molt bon gust en l'arranjament de flors i plantes.",
+      "stars": 4,
+      "publishAt": "Hace 7 años",
+      "likesCount": 1,
+      "isLocalGuide": true,
+      "publishedAtDate": "2018-11-28T15:38:44.244Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 214
+    },
+    {
+      "name": "Daria",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 7 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2018-10-25T17:30:57.039Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 50
+    },
+    {
+      "name": "Gaby Gaby",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 8 años",
+      "likesCount": 0,
+      "isLocalGuide": true,
+      "publishedAtDate": "2017-09-06T14:53:30.420Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 59
+    },
+    {
+      "name": "Carme Jimenez",
+      "text": null,
+      "stars": 5,
+      "publishAt": "Hace 9 años",
+      "likesCount": 0,
+      "isLocalGuide": false,
+      "publishedAtDate": "2017-01-30T22:23:10.736Z",
+      "responseFromOwnerDate": null,
+      "responseFromOwnerText": null,
+      "reviewerNumberOfReviews": 8
+    }
+  ],
+  "photoUrls": [
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-00.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-01.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-02.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-03.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-04.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-05.png",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-06.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-07.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-08.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-09.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-10.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-11.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-12.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-13.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-14.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-15.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-16.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-17.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-18.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-19.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-20.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-21.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-22.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-23.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-24.jpg",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-hero.png",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-ambient_section.png",
+    "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-ambient_footer.png"
+  ],
+  "photoMetadata": [
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-00.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con escaparate lleno de plantas y flores, señalización luminosa y cartel decorativo",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-01.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Campo de tulipanes rosa brillante contra cielo azul con nubes",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-02.jpg",
+      "type": "interior",
+      "quality": "buena",
+      "description": "Interior de floristería con expositores de flores variadas, plantas colgantes y arreglos florales en mostrador",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-03.jpg",
+      "type": "interior",
+      "quality": "buena",
+      "description": "Interior de la floristería con escaparate central lleno de flores variadas, plantas colgantes y decoración floral",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-04.jpg",
+      "type": "interior",
+      "quality": "buena",
+      "description": "Interior de floristería con amplio display de flores y plantas variadas, pared verde lima y decoración festiva",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-05.png",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Ramo de flores frescas con rosas, alstromerias y claveles en tonos rosa y crema, envuelto en papel kraft",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-06.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Exposición de flores frescas variadas en tienda: gerberas, margaritas, flores naranjas y violetas con etiquetas de precio",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-07.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Composición de plantas con flores: lavanda púrpura, geranios rosas y blancos con follaje verde, con carteles de precios.",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-08.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Limonero en maceta con frutos amarillos exhibido en la entrada de la floristería",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-09.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Variedad de plantas de flores en macetas expuestas en la entrada de la floristería",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-10.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Arreglos florales variados con rosas rojas, gerberas rosas y blancas en jarrones de cristal",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-11.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Maceta de geranios rosa en flor con etiqueta de variedad, expuesta en entrada de floristería",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-12.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Composición floral con geranios rosa y petunias moradas en maceta con follaje verde",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-13.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con entrada decorada con plantas y flores en macetas, cartel luminoso visible",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-14.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Macetas con margaritas blancas y otras flores de colores vivos en un punto de venta",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-15.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con escaparate abundante de flores coloridas y entrada con alfombra roja",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-16.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con escaparate lleno de flores y plantas decorativas, cartel iluminado y entrada destacada con alfombra roja",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-17.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Maceta con flores de geranio rosa y blanco con follaje verde exuberante, rodeada de otras plantas floridas",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-18.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Hortensia blanca con flores en tonos verde lima, arreglo floral destacado en tienda",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-19.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Estantería de plantas ornamentales en macetas de barro con flores variadas contra pared de ladrillo",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-20.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con escaparate decorado con flores de colores, plantas colgantes y entrada con alfombra roja",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-21.jpg",
+      "type": "interior",
+      "quality": "buena",
+      "description": "Interior de floristería con múltiples arreglos florales, decoraciones y mostrador de atención al cliente",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-22.jpg",
+      "type": "interior",
+      "quality": "buena",
+      "description": "Interior de floristería con gran variedad de flores frescas en jarrones y arreglos florales de múltiples colores",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-23.jpg",
+      "type": "exterior",
+      "quality": "buena",
+      "description": "Fachada de floristería con escaparate decorado con flores variadas, plantas y arreglos florales",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/photo-24.jpg",
+      "type": "producto",
+      "quality": "buena",
+      "description": "Ramo de flores con daisies blancos, crisantemos rosa y púrpura, y follaje verde en envoltorio kraft",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-hero.png",
+      "slot": "hero",
+      "type": "ambiente",
+      "quality": "buena",
+      "generated": true,
+      "description": "Imagen ambiental generada para el hero / portada",
+      "heroCandidate": true
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-ambient_section.png",
+      "slot": "ambient_section",
+      "type": "ambiente",
+      "quality": "buena",
+      "generated": true,
+      "description": "Imagen ambiental generada para una sección secundaria",
+      "heroCandidate": false
+    },
+    {
+      "url": "https://dtxwzgdwfqhxzoxngnjt.supabase.co/storage/v1/object/public/extractions/02a719c1-606c-4ea2-8c6d-8d12dc02b328/ai-ambient_footer.png",
+      "slot": "ambient_footer",
+      "type": "ambiente",
+      "quality": "buena",
+      "generated": true,
+      "description": "Imagen ambiental generada para el footer o CTA final",
+      "heroCandidate": false
+    }
+  ]
+}

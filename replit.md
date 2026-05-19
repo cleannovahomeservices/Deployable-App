@@ -1,44 +1,53 @@
-# [Project name]
+# Art Floral Aribau
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Landing page profesional para Art Floral Aribau, una floristería en Barcelona (Sarrià-Sant Gervasi). Single-page con navegación por anchors, diseño tipo lookbook premium.
 
 ## Run & Operate
 
+- `pnpm --filter @workspace/art-floral-aribau run dev` — run the frontend (port from env)
 - `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Frontend: React + Vite + Tailwind CSS + shadcn/ui + Framer Motion
+- Fonts: Playfair Display (headings) + Inter (body) via Google Fonts
+- DB: PostgreSQL + Drizzle ORM (not used for this static landing page)
+- Build: Vite (CJS bundle for API, static for frontend)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/art-floral-aribau/` — the landing page React app
+- `artifacts/art-floral-aribau/public/images/` — real product photos (photo-01 to photo-28)
+- `artifacts/art-floral-aribau/src/pages/Home.tsx` — the main single page
+- `artifacts/art-floral-aribau/vercel.json` — Vercel deploy config
+- `artifacts/api-server/` — Express API server (health endpoint only for now)
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- Static frontend-only landing page — no backend needed for this use case.
+- Images served from `public/images/` so Vercel can serve them as static assets.
+- AI-generated images used for hero/backgrounds; real photos only in product grid.
+- Vercel deployment: `vercel.json` rewrites all routes to `index.html` for SPA.
+- BASE_PATH and PORT have defaults so `vite build` works without env vars (needed for Vercel).
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Art Floral Aribau landing page with: hero, featured products grid, about section, visit us (map + hours), customer reviews, and contact footer. All in Spanish. Rating: 4.8★ / 44 Google reviews. Phone: +34 601 07 39 04.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Language: Spanish (for copy/content)
+- Deploy target: Vercel
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Google Fonts @import must be the FIRST line in index.css before @import "tailwindcss".
+- Real photos get `filter: saturate(0.92) contrast(1.02)` for visual consistency.
+- AI images and real photos must NEVER be mixed in the same grid.
+- For Vercel: BASE_PATH defaults to "/" and PORT defaults to 4173 in vite.config.ts.
 
 ## Pointers
 
